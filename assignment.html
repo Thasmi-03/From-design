@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        background-color: lemonchiffon;
+
+
+    }
+
+    h2 {
+        color: black;
+        font-family: 'Times New Roman', Times, serif;
+
+    }
+
+    button {
+        border: none;
+        background-color: orangered;
+        border-radius: 12px;
+        padding: 3px;
+        color: white;
+        font-size: 15px;
+        width: 300px;
+    }
+
+    h2 {
+        text-align: center;
+    }
+
+    form {
+        background-color: white;
+        text-align: justify;
+        border: solid 2px;
+        border-color: orangered;
+        border-radius: 20px;
+        width: 300px;
+        padding: 15px;
+        margin: 150px auto;
+
+    }
+    
+    #file{width: 300px;}
+</style>
+
+<body>
+
+    <form>
+        <h2>Assignment Submission</h2>
+        <label for="fname">First name:</label><br>
+        <input type="text" id="file" placeholder="Thasmiga"><br><br>
+
+        <label for="email">Email:</label><br>
+
+        <input type="email" id="file" placeholder="vimalthasmiga11@gmail.com"><br><br>
+        <label for="phone">Phone number:</label><br>
+        <input type="tel" id="file" name="phone" placeholder="+123-45-678"
+            pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}"><br><br>
+        <label>Gender:</label> <br><br>
+        <input type="radio" value="male">
+        <label for=""> Male</label>
+        <input type="radio" value="Female">
+        <label for="">Female</label>
+        <input type="radio" value="other">
+        <label for="">Other</label><br><br>
+
+
+        <label>Uplaod File: </label>
+        <br><br>
+        <select>
+            <option> -Choose-</option>
+        </select><br><br>
+        <label>UploadAssignment: </label>
+        <br><br>
+        <input type="file"><br><br>
+        <label>Comments / Notes</label><br>
+        <textarea rows="5" cols="30">Write something if needed---</textarea>
+        <br><br>
+        <Input type="checkbox">I agree to the submission terms<br><br><br>
+        <button>Submit Assignment</button>
+
+
+    </form>
+
+</body>
+
+</html>
